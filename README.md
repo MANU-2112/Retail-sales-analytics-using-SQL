@@ -105,6 +105,6 @@ This is an evolving hands-on learning project. Queries and analytical scenarios 
 
 ---
 
-**Author:** [Your Name]
+**Author:** [Manjunath]
 
 **Tool:** Microsoft SQL Server Management Studio (SSMS)
